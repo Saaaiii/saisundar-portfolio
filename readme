@@ -4,34 +4,42 @@ A modern and responsive developer portfolio website built to showcase my skills,
 
 ## ✨ Features
 
-- 🌙 Modern dark theme UI
-- 💎 Glassmorphism design
-- 🎨 Animated gradient background
-- ⚡ Smooth scrolling
-- 🔥 Scroll reveal animations
-- ⌨️ Typing text animation
-- 📱 Fully responsive design
-- 📂 Project showcase section
-- 📧 Contact section
+- 🌙 Responsive dark portfolio design
+- 📱 Mobile navigation and accessible page sections
+- 📂 Project gallery synced with public GitHub repositories
+- 🔗 Public source links and verified live-demo links
+- 🔒 Manually curated private-project cards with live URLs only
+- 🧰 Saved project list shown if GitHub cannot be reached
+- 📧 Gmail compose, email-app fallback, WhatsApp, and phone-call links
+- 🧩 Python and MERN stack skills
 
 ## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
-- AOS Animation Library
-- Typed.js
+- MongoDB, Express.js, React, and Node.js
+- Python, Django, and Flask
 - Boxicons
+- GitHub REST API
 
 ## 📁 Project Structure
 Portfolio/
-│
 ├── index.html
 ├── style.css
 ├── script.js
-│
 └── images/
-└── profile.png
+    └── profile.png
+
+## 🚀 Run Locally
+
+This is a static website; no package installation is required.
+
+```bash
+python3 -m http.server 8080
+```
+
+Open http://localhost:8080 in your browser. The project gallery refreshes from the public GitHub API when a connection is available.
 
 
 ## 🌐 Live Demo
@@ -48,6 +56,10 @@ My focus areas:
 - Python
 - Django
 - Flask
+- MongoDB
+- Express.js
+- React.js
+- Node.js
 - JavaScript
 - Frontend Development
 

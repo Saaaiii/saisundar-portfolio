@@ -1,197 +1,175 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b12">
+    <meta name="description" content="Sai Sundar is a full stack developer building web applications with Python and the MERN stack.">
     <title>Sai Sundar | Full Stack Developer</title>
 
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Boxicons -->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-
-    <!-- AOS Animation -->
-    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="page-glow page-glow-one" aria-hidden="true"></div>
+    <div class="page-glow page-glow-two" aria-hidden="true"></div>
 
-    <!-- Animated Background -->
-    <div class="bg-animation"></div>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#home" aria-label="Sai Sundar, home">
+                <span class="brand-mark">S<span>.</span></span>
+                <span class="brand-name">Sai Sundar</span>
+            </a>
 
-    <!-- Navbar -->
-    <header class="header">
-        <a href="#" class="logo">Sai<span></span></a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+                <span></span>
+                <span></span>
+            </button>
 
-        <nav class="navbar">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#experience">Experience</a>
-            <a href="#contact">Contact</a>
-        </nav>
+            <nav class="navbar" id="primary-navigation" aria-label="Main navigation">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+                <a class="nav-cta" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=saisundarskd%40gmail.com">Let's talk <i class="bx bx-up-arrow-alt" aria-hidden="true"></i></a>
+            </nav>
+        </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="home" id="home">
-        <div class="home-content" data-aos="fade-right">
-            <h3>Hello, I'm</h3>
-            <h1>Sai Sundar</h1>
-            <h2><span class="typing"></span></h2>
-
-            <p>
-                Python Full Stack Developer with hands-on experience in Django,
-                Flask, React.js, and modern web technologies.
-            </p>
-
-            <div class="social-icons">
-                <a href="https://github.com/Saaaiii" target="_blank"><i class='bx bxl-github'></i></a>
-                <a href="https://www.linkedin.com/in/saisundar262299" target="_blank"><i class='bx bxl-linkedin'></i></a>
-                <a href="mailto:saisundarskd@gmail.com"><i class='bx bx-envelope'></i></a>
-            </div>
-
-            <a href="#projects" class="btn">View Projects</a>
-        </div>
-
-        <div class="home-image" data-aos="zoom-in">
-            <div class="glow-square"></div>
-            <img src="images/profile.png" alt="profile">
-        </div>
-    </section>
-
-    <!-- About -->
-    <section class="about" id="about">
-        <div class="section-title" data-aos="fade-up">
-            <h2>About Me</h2>
-        </div>
-
-        <div class="about-container" data-aos="fade-up">
-            <div class="glass-card">
-                <p>
-                    I'm a passionate Full Stack Developer focused on building modern,responsive, and user-friendly web applications.
-                    
-                    I enjoy creating futuristic interfaces, scalable backend systems,and real-time applications.
-
-                    My expertise includes Python, React.js, Flask, PostgreSQL,JavaScript, and modern frontend development.
+    <main>
+        <section class="hero section-wrap" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="status-dot"></span> FULL STACK DEVELOPER <span class="eyebrow-divider">/</span> PYTHON + MERN <span class="eyebrow-divider">/</span> BENGALURU, INDIA</p>
+                <h1>Hi, I'm Sai.<br>I build <span class="gradient-text">for the web.</span></h1>
+                <p class="hero-description">
+                    I build full stack applications with Python and the MERN stack, bringing together polished interfaces, APIs, and reliable data.
                 </p>
-            </div>
-        </div>
-    </section>
 
-    <!-- Skills -->
-    <section class="skills" id="skills">
-        <div class="section-title" data-aos="fade-up">
-            <h2>Skills</h2>
-        </div>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">Explore my work <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+                    <a class="button button-quiet" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=saisundarskd%40gmail.com">Get in touch <i class="bx bx-envelope" aria-hidden="true"></i></a>
+                </div>
 
-        <div class="skills-container">
-            <div class="skill-card" data-aos="flip-left">HTML</div>
-            <div class="skill-card" data-aos="flip-left">CSS</div>
-            <div class="skill-card" data-aos="flip-left">JavaScript</div>
-            <div class="skill-card" data-aos="flip-left">React.js</div>
-            <div class="skill-card" data-aos="flip-left">Python</div>
-            <div class="skill-card" data-aos="flip-left">Flask</div>
-            <div class="skill-card" data-aos="flip-left">Django</div>
-            <div class="skill-card" data-aos="flip-left">Node.js</div>
-            <div class="skill-card" data-aos="flip-left">PostgreSQL</div>
-        </div>
-    </section>
-
-    <!-- Projects -->
-    <section class="projects" id="projects">
-        <div class="section-title" data-aos="fade-up">
-            <h2>Projects</h2>
-        </div>
-
-        <div class="project-container">
-
-            <div class="project-card" data-aos="zoom-in-up">
-                <h3>EV Charger Website</h3>
-                <p>
-                    Developed a real-time EV charger management website with responsive UI,
-                    backend API integration, and dynamic frontend interactions.
-                </p>
-            </div>
-
-            <div class="project-card" data-aos="zoom-in-up">
-                <h3>College Enquiry Chatbot</h3>
-                <p>
-                    Built an intelligent chatbot system using Machine Learning to automate
-                    college enquiry responses.
-                </p>
-            </div>
-
-            <div class="project-card" data-aos="zoom-in-up">
-                <h3>Disease Prediction System</h3>
-                <p>
-                    Created a machine learning application to predict diseases using medical datasets.
-                </p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Experience -->
-    <section class="experience" id="experience">
-        <div class="section-title" data-aos="fade-up">
-            <h2>Experience</h2>
-        </div>
-
-        <div class="timeline">
-            <div class="timeline-item" data-aos="fade-right">
-                <div class="timeline-content">
-                    <h3>Web Developer Intern</h3>
-                    <h4>EmbDes Technologies Pvt. Ltd.</h4>
-                    <span>2025</span>
-                    <p>
-                        Worked on frontend UI development using React.js and backend integration with Node.js.
-                    </p>
+                <div class="hero-socials" aria-label="Social profiles">
+                    <a href="https://github.com/Saaaiii" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><i class="bx bxl-github" aria-hidden="true"></i></a>
+                    <a href="https://www.linkedin.com/in/saisundar262299" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><i class="bx bxl-linkedin" aria-hidden="true"></i></a>
+                    <span class="social-caption">Find me online</span>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <!-- Contact -->
-    <section class="contact" id="contact">
-        <div class="section-title" data-aos="fade-up">
-            <h2>Contact</h2>
-        </div>
-
-        <div class="contact-container" data-aos="zoom-in">
-            <div class="glass-card">
-                <h3>Let's Connect</h3>
-
-                <p>Email: saisundarskd@gmail.com</p>
-                <p>Phone: 9385715595</p>
-                <p>Bangalore, Karnataka</p>
-
-                <a href="mailto:saisundarskd@gmail.com" class="btn">
-                    Contact Me
-                </a>
+            <div class="hero-visual" aria-label="Portrait of Sai Sundar">
+                <div class="portrait-frame">
+                    <img src="images/profile-cutout.png" alt="Sai Sundar" fetchpriority="high">
+                </div>
+                <div class="floating-note note-top"><span class="note-icon"><i class="bx bx-code-alt" aria-hidden="true"></i></span><span><strong>Thoughtful code</strong><small>Built with care</small></span></div>
+                <div class="floating-note note-bottom"><span class="note-icon note-icon-green"><i class="bx bx-bulb" aria-hidden="true"></i></span><span><strong>Curious by nature</strong><small>Always learning</small></span></div>
+                <span class="visual-spark spark-one" aria-hidden="true">✳</span>
+                <span class="visual-spark spark-two" aria-hidden="true">✦</span>
             </div>
-        </div>
-    </section>
 
-    <!-- Footer -->
-    <footer class="foot">
-        <!-- <p>© 2026 Sai Sundar | Designed with Creativity</p> -->
-         <p>              THANKS FOR VISITING ✨
-            Turning ideas into interactive experiences
-                🚀 Code • Create • Improve
-                 ─────────────────────────
-            © Sai Sundar | Portfolio 2026
-</p>
+            <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+        </section>
+
+        <section class="section-wrap about-section" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">A LITTLE ABOUT ME</p>
+                <h2>Making the complex<br><span class="gradient-text">feel simple.</span></h2>
+            </div>
+            <div class="about-content">
+                <p class="about-lead">I build full stack products across Python and the MERN stack, with care for both the user experience and the systems behind it.</p>
+                <p class="section-copy">My toolkit includes MongoDB, Express.js, React, Node.js, Python, Django, and Flask. I enjoy taking a project from its first sketch to a thoughtful, dependable experience — from responsive interfaces to backend APIs and data.</p>
+                <div class="about-facts">
+                    <div class="fact"><span class="fact-icon"><i class="bx bx-map" aria-hidden="true"></i></span><span><small>Based in</small><strong>Bengaluru, India</strong></span></div>
+                    <div class="fact"><span class="fact-icon"><i class="bx bx-code-curly" aria-hidden="true"></i></span><span><small>Focused on</small><strong>Full stack development</strong></span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-wrap skills-section" id="skills">
+            <div class="section-heading section-heading-row">
+                <div>
+                    <p class="eyebrow">TOOLS OF THE TRADE</p>
+                    <h2>Skills &amp; <span class="gradient-text">technologies</span></h2>
+                </div>
+                <p class="section-copy">The tools I use to bring ideas to life and keep learning along the way.</p>
+            </div>
+            <div class="skills-grid">
+                <article class="skill-group">
+                    <span class="skill-icon"><i class="bx bx-layout" aria-hidden="true"></i></span>
+                    <h3>Frontend</h3>
+                    <div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React.js</span></div>
+                </article>
+                <article class="skill-group">
+                    <span class="skill-icon"><i class="bx bx-server" aria-hidden="true"></i></span>
+                    <h3>Backend</h3>
+                    <div class="skill-tags"><span>Python</span><span>Django</span><span>Flask</span><span>Node.js</span><span>Express.js</span></div>
+                </article>
+                <article class="skill-group">
+                    <span class="skill-icon"><i class="bx bx-data" aria-hidden="true"></i></span>
+                    <h3>Data &amp; tools</h3>
+                    <div class="skill-tags"><span>MongoDB</span><span>PostgreSQL</span><span>Git</span><span>REST APIs</span></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="projects-section" id="projects">
+            <div class="section-wrap">
+                <div class="section-heading section-heading-row">
+                    <div>
+                        <p class="eyebrow">SELECTED WORK <span class="eyebrow-divider">/</span> OPEN SOURCE</p>
+                        <h2>Things I've <span class="gradient-text">built.</span></h2>
+                    </div>
+                    <a class="text-link" href="https://github.com/Saaaiii?tab=repositories">All repositories <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+                </div>
+                <p class="project-status" id="project-status" role="status" aria-live="polite">Loading projects…</p>
+                <div class="project-grid" id="project-grid" aria-busy="true"></div>
+            </div>
+        </section>
+
+        <section class="section-wrap experience-section" id="experience">
+            <div class="section-heading">
+                <p class="eyebrow">WHERE I'VE BEEN</p>
+                <h2>Experience &amp; <span class="gradient-text">growth.</span></h2>
+            </div>
+            <article class="experience-card">
+                <div class="experience-marker"><span></span></div>
+                <div class="experience-details">
+                    <div class="experience-topline"><span class="experience-date">2025</span><span class="experience-type">INTERNSHIP</span></div>
+                    <h3>Web Developer Intern</h3>
+                    <h4>EmbDes Technologies Pvt. Ltd.</h4>
+                    <p>Worked on frontend user interfaces with React.js and supported backend integration with Node.js.</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="section-wrap contact-section" id="contact">
+            <div class="contact-card">
+                <div class="contact-copy">
+                    <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+                    <h2>Let's make something<br><span class="gradient-text">meaningful.</span></h2>
+                    <p class="section-copy">Have an idea, an opportunity, or just want to say hello? My inbox is open.</p>
+                    <a class="button button-primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=saisundarskd%40gmail.com">Start a conversation <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+                </div>
+                <div class="contact-details">
+                    <a class="contact-item" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=saisundarskd%40gmail.com"><span class="contact-icon"><i class="bx bx-envelope" aria-hidden="true"></i></span><span><small>EMAIL</small><strong>saisundarskd@gmail.com</strong></span><i class="bx bx-up-arrow-alt contact-arrow" aria-hidden="true"></i></a>
+                    <a class="contact-alternative" href="mailto:saisundarskd@gmail.com">Open in your email app <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+                    <a class="contact-item" href="https://wa.me/919385715595"><span class="contact-icon"><i class="bx bxl-whatsapp" aria-hidden="true"></i></span><span><small>WHATSAPP</small><strong>Message +91 93857 15595</strong></span><i class="bx bx-up-arrow-alt contact-arrow" aria-hidden="true"></i></a>
+                    <a class="contact-alternative" href="tel:+919385715595">Call from your phone app <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+                    <div class="contact-item"><span class="contact-icon"><i class="bx bx-map" aria-hidden="true"></i></span><span><small>LOCATION</small><strong>Bengaluru, Karnataka</strong></span></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="#home"><span class="brand-mark">S<span>.</span></span><span class="brand-name">Sai Sundar</span></a>
+        <p>Designed with intention. Built with curiosity.</p>
+        <span class="copyright">© <span id="current-year">2026</span> Sai Sundar</span>
     </footer>
-
-    <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 
     <script src="script.js"></script>
 </body>
